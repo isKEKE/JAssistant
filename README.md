@@ -1,5 +1,10 @@
 # 🤖 JAssistant - Your Personal Life AI Assistant (像 Jarvis 一样的生活助理)
 
+> [!NOTE]
+> **项目已归档 / Archived**：这个项目已经凉了（不再继续维护），不过目前正在研究和折腾新的个人 AI 方向与项目，感谢关注～
+>
+> *This project has been discontinued and archived. New experiments in personal AI are underway.*
+
 ## ✨ 前言
 
 小的时候刚接触电脑编程，名字我记得叫易语言，那时我使用if else语句制作了一个智能助手，很简单希望它能理解我说什么并做出一定行为来帮助我。后来我看了钢铁侠，其中的贾维斯(Jarvis), 它真的完美符合我的幻想，一个很Cool的AI去帮助它的Master。
